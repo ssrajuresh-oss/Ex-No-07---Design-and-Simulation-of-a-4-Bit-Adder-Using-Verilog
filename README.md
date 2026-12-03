@@ -100,6 +100,7 @@ endmodule
 
 ### Simulation Waveforms
 
+<img width="1600" height="870" alt="image" src="https://github.com/user-attachments/assets/d0c38432-f9f2-4fa2-95bb-45b3bd5d93ef" />
 
 
 
